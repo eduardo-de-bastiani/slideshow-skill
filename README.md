@@ -28,6 +28,10 @@ Pretty simple. Ask your agent to use Slideshow or type `/slideshow` in your chat
   <img src="assets/slide-evidence.webp" width="880" alt="Example slide comparing three fictional rail timetables. Coordinated transfers save 31 minutes versus 14 minutes for faster trains.">
 </p>
 
+<p align="center">
+  <img src="assets/slide-roadmap.webp" width="880" alt="Example 18-month rail rollout slide with a full-width track timeline across three phases: signaling and passing loops in months 1 to 9, timetable trial in months 10 to 14, and full :00/:30 synchronized service in months 15 to 18.">
+</p>
+
 ## License and credits
 
 [MIT](LICENSE). The visual review draws on [Taste Skill](https://github.com/Leonxlnx/taste-skill) by Leonxlnx and [Unslop](https://heydamir.design/unslop) by Damir Sokolovsky.
