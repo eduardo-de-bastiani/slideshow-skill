@@ -1,0 +1,30 @@
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Local environment and logs
+.env
+.env.*
+*.log
+
+# Temporary and patch artifacts
+*.tmp
+.slideshow-*
+
+# Skill installer output
+.agents/
+.claude/
+.gemini/
+skills-lock.json
