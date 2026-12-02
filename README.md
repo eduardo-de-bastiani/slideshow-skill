@@ -14,7 +14,7 @@ npx skills add eduardo-de-bastiani/slideshow-skill
 
 ## Usage
 
-Pretty simple. Ask your agent to use Slideshow (`$slideshow` in Codex).
+Pretty simple. Ask your agent to use Slideshow or type `/slideshow` in your chat.
 
 ## Features
 
