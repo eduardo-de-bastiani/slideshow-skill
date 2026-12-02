@@ -1,6 +1,12 @@
-# Slideshow
-
-An agent skill for building and editing standalone HTML slide decks. [Read the skill](skills/slideshow/SKILL.md)
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="assets/logo-light.webp">
+    <img src="assets/logo-light.webp" width="160" alt="">
+  </picture>
+  <h1>Slideshow</h1>
+  <p>An agent skill for building and editing standalone HTML slide decks. <a href="skills/slideshow/SKILL.md">Read the skill</a></p>
+</div>
 
 <p align="center">
   <img src="assets/slide-cover.webp" width="880" alt="Clock-face rail title slide with a diagram showing trains meeting at a hub every half hour.">
