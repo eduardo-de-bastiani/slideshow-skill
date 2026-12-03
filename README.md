@@ -8,6 +8,22 @@
   <p>An agent skill for building and editing standalone HTML slide decks. <a href="skills/slideshow/SKILL.md">Read the skill</a></p>
 </div>
 
+Stuck on a class presentation? Drowning in quarterly numbers? Need to explain something tricky in five minutes? Give Slideshow your notes, outline, or data, and tell it who’s in the room.
+
+## Install
+
+Install for Claude Code, Codex, Gemini CLI, Antigravity, or another [supported agent](https://github.com/vercel-labs/skills/blob/main/docs/agents.md).
+
+```sh
+npx skills add eduardo-de-bastiani/slideshow-skill
+```
+
+## Usage
+
+Pretty simple. Ask your agent to use Slideshow. If your agent supports skill slash commands, type `/slideshow`.
+
+## Slide decks created with the Slideshow skill
+
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: no-preference)" srcset="assets/subsea-grid.gif">
@@ -17,24 +33,6 @@
 
 <p align="center">Example deck on subsea cable repair.</p>
 
-## Install
-
-```sh
-npx skills add eduardo-de-bastiani/slideshow-skill
-```
-
-## Usage
-
-Pretty simple. Ask your agent to use Slideshow or type `/slideshow` in your chat.
-
-## Features
-
-- One HTML file that plays offline.
-- Clean layouts that fit projectors and wide screens.
-- Slide builds you can step through with a keyboard, mouse, or clicker.
-- Motion with reduced-motion support and [guidance for embedded demos](skills/slideshow/references/demo-video.md).
-- Targeted edits that preserve your manual changes. The [optional patch helper](skills/slideshow/scripts/patch_html.py) uses Python 3.8+.
-
 <p align="center">
   <picture>
     <source media="(prefers-reduced-motion: no-preference)" srcset="assets/orbit-grid.gif">
@@ -43,6 +41,14 @@ Pretty simple. Ask your agent to use Slideshow or type `/slideshow` in your chat
 </p>
 
 <p align="center">How a satellite changes orbit. Created with Gemini 4 Neon High using the Slideshow skill.</p>
+
+## Features
+
+- One HTML file that plays offline.
+- Clean layouts that fit projectors and wide screens.
+- Slide builds you can step through with a keyboard, mouse, or clicker.
+- Motion with reduced-motion support and [guidance for embedded demos](skills/slideshow/references/demo-video.md).
+- Targeted edits that preserve your manual changes. The [optional patch helper](skills/slideshow/scripts/patch_html.py) uses Python 3.8+.
 
 ## License and credits
 
