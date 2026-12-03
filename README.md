@@ -49,7 +49,7 @@ Pretty simple. Ask your agent to use Slideshow. If your agent supports skill sla
   </picture>
 </p>
 
-<p align="center">Example deck on quarterly results at a fictional game studio.</p>
+<p align="center">Example deck on quarterly results at a game studio.</p>
 
 <p align="center">
   <picture>
