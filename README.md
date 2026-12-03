@@ -60,7 +60,7 @@ Pretty simple. Ask your agent to use Slideshow. If your agent supports skill sla
 
 <p align="center">Example deck on memory allocation in C.</p>
 
-All four decks were made with Slideshow and Gemini 4 Neon High. The subsea cable deck also used GPT 6.2 Sol Medium and Gemini 4 Carbon Medium.
+All decks were made with Slideshow skill and Gemini 4 Neon High.
 
 ## Features
 
