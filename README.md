@@ -1,9 +1,6 @@
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="<img width="640" height="504" alt="logo-dark" src="https://github.com/user-attachments/assets/2ebce32c-0711-40fd-a17a-ef91a610fa43" />
-    <source media="(prefers-color-scheme: light)" srcset="<img width="640" height="504" alt="logo-light" src="https://github.com/user-attachments/assets/d5f14fd6-7c79-4afe-aa17-04094d05392c" />
-    <img src="docs/previews/logo-light.webp" width="160" alt="">
-  </picture>
+  <img src="https://raw.githubusercontent.com/eduardo-de-bastiani/slideshow-skill/128d968fa1681b363bafdfbc70bc32016a7f3b20/docs/previews/logo-dark.webp#gh-dark-mode-only" width="160" alt="">
+  <img src="https://raw.githubusercontent.com/eduardo-de-bastiani/slideshow-skill/128d968fa1681b363bafdfbc70bc32016a7f3b20/docs/previews/logo-light.webp#gh-light-mode-only" width="160" alt="">
   <h1>Slideshow</h1>
   <p>An agent skill for building and editing standalone HTML slide decks. <a href="skills/slideshow/SKILL.md">Read the skill</a></p>
 </div>
@@ -28,8 +25,8 @@ Download a standalone HTML file to present offline or share it with your agent a
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="<img width="1752" height="660" alt="subsea-grid" src="https://github.com/user-attachments/assets/aa62a0d9-3fa5-4de3-801b-79a9b4d7e798" />
-    <img src="docs/previews/subsea-grid.webp" width="880" alt="Six slides on subsea cable repair showing a cable break, cable layers, a backup route, simulated traffic recovery, the repair sequence, and a ship lifting the cable.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/eduardo-de-bastiani/slideshow-skill/128d968fa1681b363bafdfbc70bc32016a7f3b20/docs/previews/subsea-grid.webp">
+    <img src="https://raw.githubusercontent.com/eduardo-de-bastiani/slideshow-skill/128d968fa1681b363bafdfbc70bc32016a7f3b20/docs/previews/subsea-grid.gif" width="880" alt="Six slides on subsea cable repair showing a cable break, cable layers, a backup route, simulated traffic recovery, the repair sequence, and a ship lifting the cable.">
   </picture>
 </p>
 
@@ -37,8 +34,8 @@ Download a standalone HTML file to present offline or share it with your agent a
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="<img width="1752" height="660" alt="orbit-grid" src="https://github.com/user-attachments/assets/9631b4ae-833b-4a0f-a106-4fbb0b1c4ccf" />
-    <img src="docs/previews/orbit-grid.webp" width="880" alt="Six slides showing how a satellite reaches a higher circular orbit with two burns and a coast along an elliptical path.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/eduardo-de-bastiani/slideshow-skill/128d968fa1681b363bafdfbc70bc32016a7f3b20/docs/previews/orbit-grid.webp">
+    <img src="https://raw.githubusercontent.com/eduardo-de-bastiani/slideshow-skill/128d968fa1681b363bafdfbc70bc32016a7f3b20/docs/previews/orbit-grid.gif" width="880" alt="Six slides showing how a satellite reaches a higher circular orbit with two burns and a coast along an elliptical path.">
   </picture>
 </p>
 
@@ -46,8 +43,8 @@ Download a standalone HTML file to present offline or share it with your agent a
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="<img width="1752" height="660" alt="quarter-grid" src="https://github.com/user-attachments/assets/c5393d42-c9b4-448e-b574-e155cbb5d83b" />
-    <img src="docs/previews/quarter-grid.webp" width="880" alt="Six slides reviewing a fictional game studio’s quarterly revenue, player trends, gross margins, and decisions for the next quarter.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/eduardo-de-bastiani/slideshow-skill/128d968fa1681b363bafdfbc70bc32016a7f3b20/docs/previews/quarter-grid.webp">
+    <img src="https://raw.githubusercontent.com/eduardo-de-bastiani/slideshow-skill/128d968fa1681b363bafdfbc70bc32016a7f3b20/docs/previews/quarter-grid.gif" width="880" alt="Six slides reviewing a fictional game studio’s quarterly revenue, player trends, gross margins, and decisions for the next quarter.">
   </picture>
 </p>
 
@@ -55,8 +52,8 @@ Download a standalone HTML file to present offline or share it with your agent a
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="<img width="1752" height="660" alt="memory-grid" src="https://github.com/user-attachments/assets/32eae286-3601-4c56-8fae-a06c2e715af2" />
-    <img src="docs/previews/memory-grid.webp" width="880" alt="Six slides showing how malloc finds and splits free blocks, how free makes a block available again, and how fragmentation limits contiguous space.">
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/eduardo-de-bastiani/slideshow-skill/128d968fa1681b363bafdfbc70bc32016a7f3b20/docs/previews/memory-grid.webp">
+    <img src="https://raw.githubusercontent.com/eduardo-de-bastiani/slideshow-skill/128d968fa1681b363bafdfbc70bc32016a7f3b20/docs/previews/memory-grid.gif" width="880" alt="Six slides showing how malloc finds and splits free blocks, how free makes a block available again, and how fragmentation limits contiguous space.">
   </picture>
 </p>
 
