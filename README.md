@@ -9,7 +9,10 @@
 </div>
 
 <p align="center">
-  <img src="assets/slide-cover.webp" width="880" alt="Clock-face rail title slide with a diagram showing trains meeting at a hub every half hour.">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/slide-cover.gif">
+    <img src="assets/slide-cover.webp" width="880" alt="How a subsea cable is repaired. A cut in the cable exposes its inner fibers.">
+  </picture>
 </p>
 
 ## Install
@@ -31,11 +34,11 @@ Pretty simple. Ask your agent to use Slideshow or type `/slideshow` in your chat
 - Targeted edits that preserve your manual changes. The [optional patch helper](skills/slideshow/scripts/patch_html.py) uses Python 3.8+.
 
 <p align="center">
-  <img src="assets/slide-evidence.webp" width="880" alt="Example slide comparing three fictional rail timetables. Coordinated transfers save 31 minutes versus 14 minutes for faster trains.">
+  <img src="assets/slide-evidence.webp" width="880" alt="Simulated traffic falls from 100% of normal to 20% after a cable break and recovers to 70% after rerouting.">
 </p>
 
 <p align="center">
-  <img src="assets/slide-roadmap.webp" width="880" alt="Example 18-month rail rollout slide with a full-width track timeline across three phases: signaling and passing loops in months 1 to 9, timetable trial in months 10 to 14, and full :00/:30 synchronized service in months 15 to 18.">
+  <img src="assets/slide-roadmap.webp" width="880" alt="Three steps to repair a subsea cable: locate the fault, recover the cable, then splice and test it.">
 </p>
 
 ## License and credits
