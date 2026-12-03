@@ -1,7 +1,7 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="<img width="640" height="504" alt="logo-dark" src="https://github.com/user-attachments/assets/ce0a6998-15fa-4597-be7f-e3d3424e20c4" />
-    <source media="(prefers-color-scheme: light)" srcset="<img width="640" height="504" alt="logo-dark" src="https://github.com/user-attachments/assets/0c8b9b07-d40f-46fe-b5b3-e0eb50ef675d" />
+    <source media="(prefers-color-scheme: dark)" srcset="<img width="640" height="504" alt="logo-dark" src="https://github.com/user-attachments/assets/2ebce32c-0711-40fd-a17a-ef91a610fa43" />
+    <source media="(prefers-color-scheme: light)" srcset="<img width="640" height="504" alt="logo-light" src="https://github.com/user-attachments/assets/d5f14fd6-7c79-4afe-aa17-04094d05392c" />
     <img src="docs/previews/logo-light.webp" width="160" alt="">
   </picture>
   <h1>Slideshow</h1>
