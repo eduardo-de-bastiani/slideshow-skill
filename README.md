@@ -15,6 +15,8 @@
   </picture>
 </p>
 
+<p align="center">Example deck on subsea cable repair.</p>
+
 ## Install
 
 ```sh
