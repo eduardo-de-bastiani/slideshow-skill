@@ -9,7 +9,7 @@ Stuck on a class presentation? Drowning in quarterly numbers? Need to explain so
 
 ## Install
 
-Install for Claude Code, Codex, Gemini CLI, Antigravity, or another [supported agent](https://github.com/vercel-labs/skills/blob/main/docs/agents.md).
+Install for Claude Code, Codex, Antigravity CLI, or another [supported agent](https://github.com/vercel-labs/skills/blob/main/docs/agents.md).
 
 ```sh
 npx skills add eduardo-de-bastiani/slideshow-skill
