@@ -1,8 +1,8 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/logo-dark.webp">
-    <source media="(prefers-color-scheme: light)" srcset="assets/logo-light.webp">
-    <img src="assets/logo-light.webp" width="160" alt="">
+    <source media="(prefers-color-scheme: dark)" srcset="docs/previews/logo-dark.webp">
+    <source media="(prefers-color-scheme: light)" srcset="docs/previews/logo-light.webp">
+    <img src="docs/previews/logo-light.webp" width="160" alt="">
   </picture>
   <h1>Slideshow</h1>
   <p>An agent skill for building and editing standalone HTML slide decks. <a href="skills/slideshow/SKILL.md">Read the skill</a></p>
@@ -24,41 +24,43 @@ Pretty simple. Ask your agent to use Slideshow. If your agent supports skill sla
 
 ## Slide decks created with the Slideshow skill
 
-<p align="center">
-  <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/subsea-grid.gif">
-    <img src="assets/subsea-grid.webp" width="880" alt="Six slides on subsea cable repair showing a cable break, cable layers, a backup route, simulated traffic recovery, the repair sequence, and a ship lifting the cable.">
-  </picture>
-</p>
-
-<p align="center">Example deck on subsea cable repair.</p>
+Download a standalone HTML file to present offline or share it with your agent as a reference.
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/orbit-grid.gif">
-    <img src="assets/orbit-grid.webp" width="880" alt="Six slides showing how a satellite reaches a higher circular orbit with two burns and a coast along an elliptical path.">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="docs/previews/subsea-grid.gif">
+    <img src="docs/previews/subsea-grid.webp" width="880" alt="Six slides on subsea cable repair showing a cable break, cable layers, a backup route, simulated traffic recovery, the repair sequence, and a ship lifting the cable.">
   </picture>
 </p>
 
-<p align="center">Example deck on how a satellite changes orbit.</p>
+<p align="center">Example deck on subsea cable repair. <a href="assets/subsea-cable-repair.html">Standalone HTML</a></p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/quarter-grid.gif">
-    <img src="assets/quarter-grid.webp" width="880" alt="Six slides reviewing a fictional game studio’s quarterly revenue, player trends, gross margins, and decisions for the next quarter.">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="docs/previews/orbit-grid.gif">
+    <img src="docs/previews/orbit-grid.webp" width="880" alt="Six slides showing how a satellite reaches a higher circular orbit with two burns and a coast along an elliptical path.">
   </picture>
 </p>
 
-<p align="center">Example deck on quarterly results at a game studio.</p>
+<p align="center">Example deck on how a satellite changes orbit. <a href="assets/satellite-orbits.html">Standalone HTML</a></p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/memory-grid.gif">
-    <img src="assets/memory-grid.webp" width="880" alt="Six slides showing how malloc finds and splits free blocks, how free makes a block available again, and how fragmentation limits contiguous space.">
+    <source media="(prefers-reduced-motion: no-preference)" srcset="docs/previews/quarter-grid.gif">
+    <img src="docs/previews/quarter-grid.webp" width="880" alt="Six slides reviewing a fictional game studio’s quarterly revenue, player trends, gross margins, and decisions for the next quarter.">
   </picture>
 </p>
 
-<p align="center">Example deck on memory allocation in C.</p>
+<p align="center">Example deck on quarterly results at a game studio. <a href="assets/quarterly-results.html">Standalone HTML</a></p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="docs/previews/memory-grid.gif">
+    <img src="docs/previews/memory-grid.webp" width="880" alt="Six slides showing how malloc finds and splits free blocks, how free makes a block available again, and how fragmentation limits contiguous space.">
+  </picture>
+</p>
+
+<p align="center">Example deck on memory allocation in C. <a href="assets/memory-allocation.html">Standalone HTML</a></p>
 
 All decks were made with Slideshow skill and Gemini 4 Neon High.
 
