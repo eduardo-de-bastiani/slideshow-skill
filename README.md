@@ -40,7 +40,27 @@ Pretty simple. Ask your agent to use Slideshow. If your agent supports skill sla
   </picture>
 </p>
 
-<p align="center">How a satellite changes orbit. Created with Gemini 4 Neon High using the Slideshow skill.</p>
+<p align="center">Example deck on how a satellite changes orbit.</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/quarter-grid.gif">
+    <img src="assets/quarter-grid.webp" width="880" alt="Six slides reviewing a fictional game studio’s quarterly revenue, player trends, gross margins, and decisions for the next quarter.">
+  </picture>
+</p>
+
+<p align="center">Example deck on quarterly results at a fictional game studio.</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/memory-grid.gif">
+    <img src="assets/memory-grid.webp" width="880" alt="Six slides showing how malloc finds and splits free blocks, how free makes a block available again, and how fragmentation limits contiguous space.">
+  </picture>
+</p>
+
+<p align="center">Example deck on memory allocation in C.</p>
+
+All four decks were made with Slideshow and Gemini 4 Neon High. The subsea cable deck also used GPT 6.2 Sol Medium and Gemini 4 Carbon Medium.
 
 ## Features
 
