@@ -35,6 +35,15 @@ Pretty simple. Ask your agent to use Slideshow or type `/slideshow` in your chat
 - Motion with reduced-motion support and [guidance for embedded demos](skills/slideshow/references/demo-video.md).
 - Targeted edits that preserve your manual changes. The [optional patch helper](skills/slideshow/scripts/patch_html.py) uses Python 3.8+.
 
+<p align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/orbit-grid.gif">
+    <img src="assets/orbit-grid.webp" width="880" alt="Six slides showing how a satellite reaches a higher circular orbit with two burns and a coast along an elliptical path.">
+  </picture>
+</p>
+
+<p align="center">How a satellite changes orbit. Created with Gemini 4 Neon High using the Slideshow skill.</p>
+
 ## License and credits
 
 [MIT](LICENSE). The visual review draws on [Taste Skill](https://github.com/Leonxlnx/taste-skill) by Leonxlnx and [Unslop](https://heydamir.design/unslop) by Damir Sokolovsky.
